@@ -2,9 +2,9 @@
 #include <Collections/Array.hpp>
 #include <Collections/String.hpp>
 #include <Collections/StringMap.hpp>
-#include <Math/vec2.h>
-#include <Math/vec3.h>
-#include <Math/vec4.h>
+#include <Math/Vec2.hpp>
+#include <Math/Vec3.hpp>
+#include <Math/Vec4.hpp>
 
 
 namespace BData::BDF
@@ -119,7 +119,7 @@ struct Parser
     static void parse(Mem::Allocator& allocator, Collections::StringView path, Collections::StringView content,
         Segment& segment, const IO::Writer& err);
 };
-    
+
 struct Document
 {
     DisableCopy(Document);
@@ -128,7 +128,7 @@ struct Document
     {
         Mem::Allocator& allocator;
         Slice<u8> content;
-        
+
         Segment global_segment;
 
         InternalData(Mem::Allocator& allocator)
